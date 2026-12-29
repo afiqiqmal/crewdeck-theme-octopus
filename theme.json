@@ -1,0 +1,226 @@
+{
+  "format": 1,
+  "name": "Octopus",
+  "author": "afiqiqmal",
+  "licence": "MIT",
+  "description": "An octopus sailor who does four jobs at once, with little squids as subagents.",
+  "captain": "captain.glb",
+  "helper": "helper.glb",
+  "style": "cartoon",
+  "view": {
+    "zoom": 1.02,
+    "x": 0,
+    "y": -0.02
+  },
+  "helperView": {
+    "zoom": 1.02,
+    "x": 0,
+    "y": -0.02
+  },
+  "sounds": {
+    "needs_approval": "ask.wav",
+    "your_turn": "done.wav",
+    "failed": "oh-no.wav"
+  },
+  "once": [],
+  "animations": {
+    "idle": [
+      "Sit",
+      "Swim",
+      "Look",
+      "Yawn",
+      "Fish"
+    ],
+    "thinking": [
+      "Ponder",
+      "Idea",
+      "Overheat",
+      "Swim"
+    ],
+    "running_tool": [
+      "Multi",
+      "FourHands",
+      "Plates",
+      "Band",
+      "Juggle",
+      "Stir",
+      "Lift"
+    ],
+    "waiting_subagent": [
+      "Fish",
+      "Tap",
+      "Watch",
+      "Mug",
+      "Whistle"
+    ],
+    "needs_approval": [
+      "AllHands",
+      "Semaphore",
+      "Wave",
+      "Sign",
+      "Bell",
+      "Knock"
+    ],
+    "your_turn": [
+      "Message",
+      "Cheer",
+      "Tada",
+      "Dance",
+      "BigHug"
+    ],
+    "failed": [
+      "InkCloud",
+      "Tangle",
+      "Rain",
+      "Dizzy",
+      "Sulk"
+    ],
+    "unresponsive": [
+      "Droop",
+      "Doze",
+      "Stare"
+    ],
+    "ended": [
+      "Anchored",
+      "Sleep",
+      "Float"
+    ],
+    "planning": [
+      "Blueprint",
+      "Checklist",
+      "Ponder",
+      "Idea"
+    ],
+    "typing": [
+      "FourHands",
+      "Type",
+      "Multi",
+      "Groove"
+    ],
+    "hammering": [
+      "Hammer",
+      "Saw",
+      "Bonk",
+      "Band",
+      "Multi"
+    ],
+    "searching": [
+      "Spyglass",
+      "Magnify",
+      "Look",
+      "Fish"
+    ],
+    "completed": [
+      "BigHug",
+      "AllDone",
+      "Twirl",
+      "Tada",
+      "Plates"
+    ],
+    "stopped": [
+      "Anchored",
+      "Sleep",
+      "Float"
+    ]
+  },
+  "helperAnimations": {
+    "idle": [
+      "Sit",
+      "Swim",
+      "Look",
+      "Yawn",
+      "Fish"
+    ],
+    "thinking": [
+      "Ponder",
+      "Idea",
+      "Overheat",
+      "Swim"
+    ],
+    "running_tool": [
+      "Multi",
+      "FourHands",
+      "Plates",
+      "Band",
+      "Juggle",
+      "Stir",
+      "Lift"
+    ],
+    "waiting_subagent": [
+      "Fish",
+      "Tap",
+      "Watch",
+      "Mug",
+      "Whistle"
+    ],
+    "needs_approval": [
+      "AllHands",
+      "Semaphore",
+      "Wave",
+      "Sign",
+      "Bell",
+      "Knock"
+    ],
+    "your_turn": [
+      "Message",
+      "Cheer",
+      "Tada",
+      "Dance",
+      "BigHug"
+    ],
+    "failed": [
+      "InkCloud",
+      "Tangle",
+      "Rain",
+      "Dizzy",
+      "Sulk"
+    ],
+    "unresponsive": [
+      "Droop",
+      "Doze",
+      "Stare"
+    ],
+    "ended": [
+      "Anchored",
+      "Sleep",
+      "Float"
+    ],
+    "planning": [
+      "Blueprint",
+      "Checklist",
+      "Ponder",
+      "Idea"
+    ],
+    "typing": [
+      "FourHands",
+      "Type",
+      "Multi",
+      "Groove"
+    ],
+    "hammering": [
+      "Hammer",
+      "Saw",
+      "Bonk",
+      "Band",
+      "Multi"
+    ],
+    "searching": [
+      "Spyglass",
+      "Magnify",
+      "Look",
+      "Fish"
+    ],
+    "completed": [
+      "BigHug",
+      "AllDone",
+      "Twirl",
+      "Tada",
+      "Plates"
+    ],
+    "stopped": [
+      "Anchored",
+      "Sleep",
+      "Float"
+    ]
+  }
+}
